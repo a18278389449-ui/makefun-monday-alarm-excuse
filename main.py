@@ -1,1 +1,1 @@
-print("My alarm betrayed me, my blanket held me hostage, and Monday started before my soul finished loading — sorry I'm late, boss!")
+print("Monday ate my alarm, my coffee quit, and my shoes hid—so I arrived exactly when my excuses did: fashionably late.")

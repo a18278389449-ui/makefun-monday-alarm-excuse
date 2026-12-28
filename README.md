@@ -5,7 +5,9 @@
 ![Rank](https://make.fun/badge/u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0/a18278389449-ui/makefun-monday-alarm-excuse/rank.svg)
 ![Reward](https://make.fun/badge/u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0/a18278389449-ui/makefun-monday-alarm-excuse/reward.svg)
 
-A single-line Python program that prints a funny Monday lateness excuse in English (124 characters, ≤160): an alarm betrayal, a blanket hostage situation, and a soul still loading.
+A one-line Python program that prints a funny English excuse for being late on Monday, in 160 characters or fewer:
+
+> Monday ate my alarm, my coffee quit, and my shoes hid—so I arrived exactly when my excuses did: fashionably late.
 
 Run it with:
 
